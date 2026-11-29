@@ -1,6 +1,9 @@
 """Incrementally merge Story Hook Excel raw data into existing JSON files.
 
 Never deletes or regenerates existing records. Only appends / fills missing fields.
+
+Image fields (Cover Photo, Photos, cast images) accept bare filenames or URLs.
+Cloudinary upload URLs are stored as filenames only to match src/data + getImageUrl.
 """
 
 from __future__ import annotations
@@ -24,6 +27,16 @@ ROLE_MAP = {
     "guest": "Guest Role",
 }
 
+# Cloudinary delivery URLs → store filename only (matches src/data + getImageUrl).
+CLOUDINARY_UPLOAD_RE = re.compile(
+    r"^https?://res\.cloudinary\.com/[^/]+/image/upload/(?:v\d+/)?(.+)$",
+    re.IGNORECASE,
+)
+IMAGE_FILENAME_RE = re.compile(
+    r"^[^\s/\\]+\.(?:jpe?g|png|webp|gif)$",
+    re.IGNORECASE,
+)
+
 
 def clean(value) -> str:
     if value is None:
@@ -41,13 +54,59 @@ def norm_name(s: str) -> str:
     return re.sub(r"\s+", " ", clean(s)).casefold()
 
 
-def parse_urls(text) -> list[str]:
-    urls: list[str] = []
+def is_http_url(value: str) -> bool:
+    return value.startswith("http://") or value.startswith("https://")
+
+
+def is_image_ref(value: str) -> bool:
+    """True for absolute image URLs or bare image filenames from Excel."""
+    text = clean(value)
+    if not text:
+        return False
+    if is_http_url(text):
+        return True
+    return bool(IMAGE_FILENAME_RE.match(text))
+
+
+def normalize_image_ref(value) -> str:
+    """Normalize cover/photo/cast image cells to JSON image refs.
+
+    - Cloudinary upload URLs → filename only (version segment dropped)
+    - Bare filenames → unchanged
+    - Other absolute URLs → kept as-is (external sources)
+    """
+    text = clean(value)
+    if not text:
+        return ""
+    cloudinary = CLOUDINARY_UPLOAD_RE.match(text)
+    if cloudinary:
+        return cloudinary.group(1).lstrip("/")
+    if is_http_url(text):
+        return text
+    if IMAGE_FILENAME_RE.match(text):
+        return text
+    return ""
+
+
+def parse_image_refs(text) -> list[str]:
+    """Parse Photos cells: filenames and/or URLs, normalized for JSON storage."""
+    refs: list[str] = []
+    seen: set[str] = set()
     for part in re.split(r"[\s,]+", clean(text)):
         part = part.strip()
-        if part.startswith("http://") or part.startswith("https://"):
-            urls.append(part)
-    return urls
+        if not is_image_ref(part):
+            continue
+        normalized = normalize_image_ref(part)
+        if not normalized or normalized in seen:
+            continue
+        seen.add(normalized)
+        refs.append(normalized)
+    return refs
+
+
+# Back-compat alias for any external callers / older docs.
+def parse_urls(text) -> list[str]:
+    return parse_image_refs(text)
 
 
 def parse_episode_links(text) -> list[dict]:
@@ -62,7 +121,7 @@ def parse_episode_links(text) -> list[dict]:
         if not line:
             i += 1
             continue
-        if line.startswith("http://") or line.startswith("https://"):
+        if is_http_url(line):
             episodes.append({"title": "", "description": "", "link": line})
             i += 1
             continue
@@ -71,9 +130,7 @@ def parse_episode_links(text) -> list[dict]:
         j = i + 1
         while j < len(lines) and not lines[j]:
             j += 1
-        if j < len(lines) and (
-            lines[j].startswith("http://") or lines[j].startswith("https://")
-        ):
+        if j < len(lines) and is_http_url(lines[j]):
             link = lines[j]
             i = j + 1
         else:
@@ -119,8 +176,8 @@ def parse_cast_blocks(text) -> list[dict]:
         if not lines:
             continue
         image = ""
-        if lines[-1].startswith("http://") or lines[-1].startswith("https://"):
-            image = lines.pop()
+        if is_image_ref(lines[-1]):
+            image = normalize_image_ref(lines.pop())
         if len(lines) < 2:
             continue
         name = lines[0]
@@ -398,8 +455,8 @@ def merge(excel_path: Path) -> dict:
         cast_blocks = parse_cast_blocks(
             row.get("CastName,CharacterName and CastImage")
         )
-        photos = parse_urls(row.get("Photos"))
-        cover = clean(row.get("Cover Photo"))
+        photos = parse_image_refs(row.get("Photos"))
+        cover = normalize_image_ref(row.get("Cover Photo"))
 
         country_uuid = ""
         if country_name:

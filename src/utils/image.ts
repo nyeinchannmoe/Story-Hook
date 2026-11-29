@@ -1,8 +1,12 @@
 import { PLACEHOLDER_IMAGE } from '@/constants';
+import { getImageUrl } from '@/utils/cloudinaryUrl';
+
+export { getImageUrl } from '@/utils/cloudinaryUrl';
 
 export function getImageSrc(src: string | undefined | null): string {
-  if (!src || src.trim() === '') return PLACEHOLDER_IMAGE;
-  return src;
+  const resolved = getImageUrl(src);
+  if (!resolved) return PLACEHOLDER_IMAGE;
+  return resolved;
 }
 
 export function handleImageError(

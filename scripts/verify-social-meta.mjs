@@ -5,8 +5,11 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { loadLocalEnv } from './load-env.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+loadLocalEnv(root);
+
 const stories = JSON.parse(
   readFileSync(join(root, 'src/data/stories.json'), 'utf8'),
 );
@@ -15,11 +18,46 @@ const ORIGIN = 'https://story-hook.vercel.app';
 const SAMPLE = '2b7121c4-ee9f-4350-89a0-38135affdb0d';
 const APP_NAME = 'Story Hook';
 const OG_DESCRIPTION_MAX = 200;
+const DEFAULT_OG_IMAGE_PATH = '/og-default.png';
 
 function truncateForOg(text, maxLength = OG_DESCRIPTION_MAX) {
   const cleaned = text.replace(/\s+/g, ' ').trim();
   if (cleaned.length <= maxLength) return cleaned;
   return `${cleaned.slice(0, maxLength).trim()}…`;
+}
+
+function isAbsoluteHttpUrl(url) {
+  try {
+    const parsed = new URL(url);
+    return parsed.protocol === 'http:' || parsed.protocol === 'https:';
+  } catch {
+    return false;
+  }
+}
+
+function getCloudinaryBaseUrl() {
+  return String(process.env.VITE_CLOUDINARY_BASE_URL || '')
+    .trim()
+    .replace(/\/+$/, '');
+}
+
+function getImageUrl(filename) {
+  const trimmed = filename?.trim() ?? '';
+  if (!trimmed) return undefined;
+  if (isAbsoluteHttpUrl(trimmed) || trimmed.startsWith('/')) return trimmed;
+  const baseUrl = getCloudinaryBaseUrl();
+  if (!baseUrl) return undefined;
+  return `${baseUrl}/${trimmed.replace(/^\/+/, '')}`;
+}
+
+function resolveShareImage(coverPhoto, origin = ORIGIN) {
+  const trimmed = coverPhoto?.trim() ?? '';
+  if (!trimmed) return `${origin}${DEFAULT_OG_IMAGE_PATH}`;
+  const resolved = getImageUrl(trimmed);
+  if (resolved && isAbsoluteHttpUrl(resolved)) return resolved;
+  if (resolved?.startsWith('/')) return `${origin}${resolved}`;
+  if (trimmed.startsWith('/')) return `${origin}${trimmed}`;
+  return `${origin}${DEFAULT_OG_IMAGE_PATH}`;
 }
 
 function buildMeta(story) {
@@ -36,7 +74,7 @@ function buildMeta(story) {
   return {
     title: `${dramaTitle} | ${APP_NAME}`,
     description: truncateForOg(descriptionSource),
-    image: story.coverPhoto,
+    image: resolveShareImage(story.coverPhoto),
     url: `${ORIGIN}/detail/${story.uuid}`,
     type: 'article',
     siteName: APP_NAME,

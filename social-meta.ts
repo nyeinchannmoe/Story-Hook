@@ -3,6 +3,7 @@
  * and JSON-LD. Used by Vercel Edge Middleware and mirrored by build-time SEO scripts.
  * Must stay free of Node-only and React APIs.
  */
+import { getImageUrl } from './src/utils/cloudinaryUrl';
 
 export interface StoryShareFields {
   uuid: string;
@@ -125,8 +126,16 @@ export function resolveShareImage(
   origin: string,
 ): string {
   const trimmed = coverPhoto?.trim() ?? '';
-  if (trimmed && isAbsoluteHttpUrl(trimmed)) {
-    return trimmed;
+  if (!trimmed) {
+    return `${normalizeOrigin(origin)}${DEFAULT_OG_IMAGE_PATH}`;
+  }
+
+  const resolved = getImageUrl(trimmed);
+  if (resolved && isAbsoluteHttpUrl(resolved)) {
+    return resolved;
+  }
+  if (resolved?.startsWith('/') && origin) {
+    return `${normalizeOrigin(origin)}${resolved}`;
   }
   if (trimmed.startsWith('/') && origin) {
     return `${normalizeOrigin(origin)}${trimmed}`;
@@ -383,8 +392,9 @@ export function buildTvSeriesJsonLd(
         '@type': 'Person',
         name,
       };
-      if (cast?.image && isAbsoluteHttpUrl(cast.image)) {
-        person.image = cast.image;
+      const castImage = getImageUrl(cast?.image);
+      if (castImage && isAbsoluteHttpUrl(castImage)) {
+        person.image = castImage;
       }
       return person;
     })

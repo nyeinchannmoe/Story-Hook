@@ -11,9 +11,11 @@
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadLocalEnv } from './load-env.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
+loadLocalEnv(ROOT);
 const PRODUCTION_ORIGIN = 'https://story-hook.vercel.app';
 const APP_NAME = 'Story Hook';
 const DEFAULT_SITE_DESCRIPTION =
@@ -77,10 +79,34 @@ function normalizeOrigin(origin) {
   return origin.replace(/\/$/, '');
 }
 
+function getCloudinaryBaseUrl() {
+  return String(process.env.VITE_CLOUDINARY_BASE_URL || '')
+    .trim()
+    .replace(/\/+$/, '');
+}
+
+function getImageUrl(filename) {
+  const trimmed = filename?.trim() ?? '';
+  if (!trimmed) return undefined;
+  if (isAbsoluteHttpUrl(trimmed) || trimmed.startsWith('/')) return trimmed;
+  const baseUrl = getCloudinaryBaseUrl();
+  if (!baseUrl) return undefined;
+  return `${baseUrl}/${trimmed.replace(/^\/+/, '')}`;
+}
+
 function resolveShareImage(coverPhoto, origin = PRODUCTION_ORIGIN) {
   const trimmed = coverPhoto?.trim() ?? '';
-  if (trimmed && isAbsoluteHttpUrl(trimmed)) return trimmed;
-  if (trimmed.startsWith('/')) return `${normalizeOrigin(origin)}${trimmed}`;
+  if (!trimmed) {
+    return `${normalizeOrigin(origin)}${DEFAULT_OG_IMAGE_PATH}`;
+  }
+  const resolved = getImageUrl(trimmed);
+  if (resolved && isAbsoluteHttpUrl(resolved)) return resolved;
+  if (resolved?.startsWith('/')) {
+    return `${normalizeOrigin(origin)}${resolved}`;
+  }
+  if (trimmed.startsWith('/')) {
+    return `${normalizeOrigin(origin)}${trimmed}`;
+  }
   return `${normalizeOrigin(origin)}${DEFAULT_OG_IMAGE_PATH}`;
 }
 
@@ -382,8 +408,9 @@ function buildTvSeriesJsonLd(story, casts, networks, countries) {
       const name = cast?.name?.trim();
       if (!name) return null;
       const person = { '@type': 'Person', name };
-      if (cast?.image && isAbsoluteHttpUrl(cast.image)) {
-        person.image = cast.image;
+      const castImage = getImageUrl(cast?.image);
+      if (castImage && isAbsoluteHttpUrl(castImage)) {
+        person.image = castImage;
       }
       return person;
     })

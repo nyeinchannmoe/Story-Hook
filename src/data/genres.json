@@ -62,5 +62,13 @@
     {
         "uuid": "021ca804-6f79-4f43-8622-57883e0b4a3d",
         "name": "Crime"
+    },
+    {
+        "uuid": "5ac0dabc-0ed1-4b51-af54-a9c3110a185a",
+        "name": "Action"
+    },
+    {
+        "uuid": "07f0f3cb-0e1f-4690-9570-f7447802e12a",
+        "name": "Thriller"
     }
 ]

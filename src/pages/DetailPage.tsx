@@ -30,7 +30,7 @@ import {
   isValidUrl,
   type LinkPlatform,
 } from '@/utils/story';
-import { getImageSrc, handleImageError } from '@/utils/image';
+import { getImageSrc, getImageUrl, handleImageError } from '@/utils/image';
 import {
   resolveStoryCast,
   resolveStoryCountry,
@@ -266,10 +266,7 @@ export default function DetailPage() {
   const countryLabel = resolvedCountry?.country ?? '';
   const episodeLinks = story.episodeLinks ?? [];
   const canToggleSeries = Boolean(story.uuid?.trim());
-  const shareImage =
-    story.coverPhoto?.trim() && isValidUrl(story.coverPhoto.trim())
-      ? story.coverPhoto.trim()
-      : DEFAULT_OG_IMAGE;
+  const shareImage = getImageUrl(story.coverPhoto) ?? DEFAULT_OG_IMAGE;
   const detailPath = `${ROUTES.DETAIL}/${story.uuid}`;
   const jsonLd = [
     buildTvSeriesJsonLd(story, { casts, networks, countries }),
