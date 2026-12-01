@@ -4201,5 +4201,638 @@
       "123e4567-e89b-12d3-a456-426614174002",
       "402f80a3-609b-4893-b27a-7f19fbd49cf6"
     ]
+  },
+  {
+    "uuid": "9035c51c-2203-442e-b4bc-ae34715304ce",
+    "title": "Legend of Goddess Luo",
+    "mmTitle": "လော့နတ်သမီးရဲ့ ဒဏ္ဍာရီ",
+    "story": "တရုတ်သမိုင်းတွင် သွေးအစွန်းဆုံးဟု တင်စားခေါ်ဝေါ်ကြသည့် သုံးပြည်ထောင်ခေတ် (Three Kingdoms - AD 220-280) အကူးအပြောင်း ကာလကို နောက်ခံထားပြီး ရိုက်ကူးထားသော Legend of Goddess Luo (လော့ရှန် နတ်သမီး ဒဏ္ဍာရီ / 新洛神) ဇာတ်လမ်းဖြစ်ပါသည်။ ဟန်မင်းဆက်နှောင်းပိုင်း စစ်မက်ထူပြောနေချိန်တွင် ဉာဏ်ပညာနှင့် အလှအပ ပြည့်စုံသော ကျန်းမိ (Zhen Mi) သည် စစ်ဘုရင် ယွမ်ရှောက်၏ သား ယွမ်ရှီးနှင့် ထိမ်းမြားခဲ့သော်လည်း မိသားစုပြိုကွဲမှုနှင့်အတူ ခက်ခဲကြမ်းတမ်းသော ဘဝခရီးကို ဖြတ်သန်းခဲ့ရသည်။ ယဲ့မြို့ကို ချောင်ချောင် သိမ်းပိုက်ပြီးနောက်တွင်မူ ကျန်းမိ၏ ဘဝသည် ချောင်မိသားစု၏ နိုင်ငံရေးနှင့် နန်းတွင်းအရှုပ်တော်ပုံများထဲသို့ ဆွဲသွင်းခံခဲ့ရပါသည်။\n\nဇာတ်လမ်းတစ်လျှောက်တွင် စာပေနှင့် ကဗျာပါရမီရှင် ချောင်ကျိ (Cao Zhi) နှင့် ကျန်းမိတို့သည် စိတ်သဘောချင်း နားလည်ပြီး ချစ်ကြိုက်ခဲ့ကြသော်လည်း အစ်ကိုဖြစ်သူ ချောင်ဖိ (Cao Pi) ၏ သိမ်းပိုက်လိုစိတ်နှင့် နန်းတွင်းအာဏာလုပွဲများကြားတွင် ဝေးကွာခဲ့ရသည်။ ချောင်ဖိသည် ကျန်းမိကို မိဖုရားခေါင်ကြီးအဖြစ် တင်မြှောက်ခဲ့သော်လည်း နန်းတွင်းအားပြိုင်မှုများနှင့် သံသယစိတ်များကြောင့် ဆက်ဆံရေး တင်းမာလာကာ ကြေကွဲဖွယ်ရာ အဆုံးသတ်နှင့် ရင်ဆိုင်ခဲ့ရသည်။ နောက်ဆုံးတွင် ချောင်ကျိ ရေးဖွဲ့ခဲ့သော \"လော့မြစ်နတ်သမီး ကဗျာ\" သည် ကျန်းမိ၏ ပုံရိပ်ကို နတ်သမီးတစ်ပါးအဖြစ် ထာဝရ တည်ရှိစေခဲ့ပြီး ဤဇာတ်ကားသည် တရုတ်ရိုးရာ ဂီတဇာတ်မြူးဟန်များ ပေါင်းစပ်ထားသော ကြေကွဲဖွယ် အချစ်ဒရာမာတစ်ပုဒ် အဖြစ် ထင်ရှားပါသည်။",
+    "country_uuid": "2e9a6f69-4ab1-443b-b260-adadfe2acd87",
+    "rating": "7",
+    "type": "Drama",
+    "format": "Standard Series",
+    "watchLink": "https://youtube.com/playlist?list=PLDvC3rTFTO1BLaU5rcEOGAfkxw_vwrG2z&si=83AWLIPIbCkgcibt",
+    "episodes": 65,
+    "episodeLinks": [
+      {
+        "title": "Watch Link",
+        "description": "",
+        "link": "https://youtube.com/playlist?list=PLDvC3rTFTO1BLaU5rcEOGAfkxw_vwrG2z&si=83AWLIPIbCkgcibt"
+      }
+    ],
+    "aired": "Jul 4, 2013 - Jul 27, 2013",
+    "duration": "45 min",
+    "orginalNetworks": [
+      "518fb874-bdc5-4dc6-8861-3683450dc630",
+      "b22104be-932a-4069-bb27-f6c820096a20",
+      "7652f868-4567-47ea-8677-2783edd992a0",
+      "12885788-ab58-4df9-b38c-68f26d278b3b",
+      "7d588361-e0f3-499f-94da-9c744655dfdd"
+    ],
+    "cast": [
+      {
+        "castUuid": "8d150241-f47c-4bc5-b0bb-821a41cc3887",
+        "characterName": "Zhen Mi / Empress Wen Zhao / Luo Shen",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "c9b639b8-f9c3-428b-b4f4-e63ff81cf643",
+        "characterName": "Prince Cao Zhi of Chen",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "885ec3c6-2ada-4865-ba38-3b86a5cf3501",
+        "characterName": "Cao Pi / Emperor Wen of Wei",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "57efb866-037e-4316-a537-8d423957f472",
+        "characterName": "Cao Cao",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "49eaf5f7-9010-43fe-94d9-953e55f24ad6",
+        "characterName": "Guo Xiao / Empress Wen De",
+        "role": "Support Role"
+      },
+      {
+        "castUuid": "c92eab7f-a995-4005-bb7e-bdd704ccdc3d",
+        "characterName": "Zi Yan",
+        "role": "Support Role"
+      }
+    ],
+    "photos": [],
+    "coverPhoto": "dx0bD_4f_d8cjxk.jpg",
+    "genres": [
+      "3ddaa4a7-aba2-4f53-9b92-121a8a26059d",
+      "123e4567-e89b-12d3-a456-426614174000"
+    ]
+  },
+  {
+    "uuid": "9e354b35-c3ad-43af-904f-e29a6dfd5bc9",
+    "title": "Hi Venus",
+    "mmTitle": "အမှတ်တရ အချစ်နတ်သမီး",
+    "story": "ဘဝမှာ စိတ်ဖိစီးမှုတွေများနေရင် ဒီကားလေးကို အခုပဲ ကုထုံးတစ်ခုအနေနဲ့ ကြည့်လိုက်ပါ။\n\nမင်းသား Joseph Zeng နဲ့ မင်းသမီး Liang Jie တို့ ပြန်လည်တွဲဖက်ထားပြီး Chemistry ကတော့ ပြောစရာမလိုအောင် ရှယ်ပါပဲ။ ဇာတ်လမ်းအစမှာတင် ဆေးရုံအုပ်ကြီးကို 'ဆိတ်သူခိုး' လို့ ထင်မှတ်ပြီး ပြဿနာရှာမိရာကနေ စခဲ့တဲ့ သူတို့ဇာတ်လမ်းလေးက တကယ်ကို အူတက်အောင် ရယ်ရသလို... နောက်ပိုင်းမှာ တစ်ယောက်ကိုတစ်ယောက် နားလည်မှုအပြည့်နဲ့ ဖေးမကူညီကြတဲ့ပုံစံလေးက ကြည့်ရသူတိုင်းကို \"အချစ်စစ်ဆိုတာ ဒါမျိုးပါလား\" လို့ ခံစားရစေမှာပါ။ 🥰\n\nDrama တွေ၊ ပြဿနာတွေ၊ အထင်လွဲမှုတွေမပါဘဲ... တကယ့် 'Green Flag' အချစ်ဇာတ်လမ်းစစ်စစ်ကိုမှ ကြည့်ချင်သူတွေအတွက် Highly Recommend ပါနော်! ✅",
+    "country_uuid": "2e9a6f69-4ab1-443b-b260-adadfe2acd87",
+    "rating": "8.3",
+    "type": "Drama",
+    "format": "Standard Series",
+    "watchLink": "https://youtube.com/playlist?list=PLDvC3rTFTO1C6QC0azAglBitqHQEwQhQE&si=2nN7rUSkrDE3a3g5",
+    "episodes": 24,
+    "episodeLinks": [
+      {
+        "title": "Watch Link",
+        "description": "",
+        "link": "https://youtube.com/playlist?list=PLDvC3rTFTO1C6QC0azAglBitqHQEwQhQE&si=2nN7rUSkrDE3a3g5"
+      }
+    ],
+    "aired": "Dec 16, 2022 - Jan 5, 2023",
+    "duration": "45",
+    "orginalNetworks": [
+      "84e4e230-6607-4568-86bf-a8c82ce9bf97"
+    ],
+    "cast": [
+      {
+        "castUuid": "e7ebe8da-14a1-4acf-9076-65f45ab96004",
+        "characterName": "Lu Zhao Xi",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "c02ffd7a-590b-48df-b79d-b0911b6076b1",
+        "characterName": "Ye Shi Lan",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "a3bffdd1-38d1-4a58-a00c-496ca166a91f",
+        "characterName": "Lin Kai Wen / Kevin [Zhao Xi's executive assistant]",
+        "role": "Support Role"
+      },
+      {
+        "castUuid": "4f90d9a5-5151-46dd-be36-be356f4fa688",
+        "characterName": "Yao Jia Jia [Shi Lan's best friend]",
+        "role": "Support Role"
+      },
+      {
+        "castUuid": "07f5dda7-0768-4206-89d8-66de1a40606b",
+        "characterName": "Jiang Huai Ming [Pediatrician]",
+        "role": "Support Role"
+      },
+      {
+        "castUuid": "337b1137-892e-41e0-b7fe-b03075cea3b8",
+        "characterName": "Huang Bo Hao [Chief Director of Pediatrics]",
+        "role": "Support Role"
+      }
+    ],
+    "photos": [],
+    "coverPhoto": "QzvQW_4f_rulozz.jpg",
+    "genres": [
+      "29a5b7e7-25b7-4241-bfc9-9a69e10b010a",
+      "123e4567-e89b-12d3-a456-426614174000",
+      "123e4567-e89b-12d3-a456-426614174001"
+    ]
+  },
+  {
+    "uuid": "8cca7879-4639-435b-8795-6c2b84c6db59",
+    "title": "Bank on Me",
+    "mmTitle": "တောက်မယ့်မီးခဲ တရဲရဲ",
+    "story": "၂၀၂၄ ခုနှစ်တွင် ထွက်ရှိခဲ့သော တရုတ်ရုပ်သံဇာတ်လမ်းတွဲ Bank on Me (တရုတ်နာမည် - 前途无量 / The Promising) သည် ဘဏ်လုပ်ငန်းနယ်ပယ်အတွင်းရှိ အကျင့်ပျက်ခြစားမှုများ၊ ရာထူးအာဏာလုပွဲများနှင့် လုပ်ငန်းခွင်နိုင်ငံရေးများကို အသားပေးရိုက်ကူးထားသော ဒရာမာဇာတ်ကားကောင်းတစ်ပုဒ် ဖြစ်ပါသည်။ ဇာတ်လမ်းမှာ ဖြောင့်မတ်ပြီး အရည်အချင်းရှိသော လူငယ်ဘဏ်လုပ်ငန်းရှင် လင်ချန် (Lin Qiang) သည် ချေးငွေအတည်ပြုချက် လက်မှတ်မထိုးပေးခဲ့ခြင်းကြောင့် အထက်လူကြီး၏ ငြိုငြင်မှုကို ခံရကာ လုပ်ငန်းကျဆင်းနေသော ဘဏ်ခွဲငယ်တစ်ခုသို့ ရာထူးလျှော့ချ ပြောင်းရွှေ့ခံခဲ့ရရာမှ စတင်ပါသည်။\n\nသို့သော် လင်ချန်သည် စိတ်ဓာတ်မကျဘဲ သူ၏ ထက်မြက်သော ဉာဏ်ပညာနှင့် အခြေခံစည်းမျဉ်းစည်းကမ်းများအပေါ် ခိုင်မာစွာ ရပ်တည်မှုတို့ဖြင့် ထိုဘဏ်ခွဲငယ်ကို ပြန်လည်ဦးမော့လာအောင် စွမ်းဆောင်နိုင်ခဲ့သည်။ ထိုသို့ ကြိုးပမ်းရင်း ဘဏ်အတွင်းပိုင်းရှိ ကြီးမားသော ငွေကြေးအရှုပ်တော်ပုံများနှင့် အကျင့်ပျက်ခြစားမှု ကွန်ရက်ကြီးကို ဖော်ထုတ်မိသွားသောအခါ အာဏာရှိသူများ၏ ဖိအားပေး တိုက်ခိုက်မှုများနှင့် ရင်ဆိုင်ရပါတော့သည်။ နောက်ဆုံးတွင် လင်ချန်သည် မိတ်ဆွေကောင်းများနှင့်အတူ အခက်အခဲများစွာကို ကျော်ဖြတ်ကာ မတရားမှုများကို ဖော်ထုတ်ပြီး ဘဏ်လုပ်ငန်း၏ ဂုဏ်သိက္ခာကို ပြန်လည်ထိန်းသိမ်းနိုင်ခဲ့ပုံကို စိတ်လှုပ်ရှားဖွယ် ရိုက်ကူးတင်ဆက်ထားပါသည်။",
+    "country_uuid": "2e9a6f69-4ab1-443b-b260-adadfe2acd87",
+    "rating": "7.6",
+    "type": "Drama",
+    "format": "Standard Series",
+    "watchLink": "https://youtube.com/playlist?list=PLDvC3rTFTO1CY_IcZBpv9U-cwWUg5NAg8&si=Zbxi0d4SXpLNlR8M",
+    "episodes": 26,
+    "episodeLinks": [
+      {
+        "title": "Watch Link",
+        "description": "",
+        "link": "https://youtube.com/playlist?list=PLDvC3rTFTO1CY_IcZBpv9U-cwWUg5NAg8&si=Zbxi0d4SXpLNlR8M"
+      }
+    ],
+    "aired": "Aug 18, 2024 - Aug 27, 2024",
+    "duration": "45 min",
+    "orginalNetworks": [
+      "518fb874-bdc5-4dc6-8861-3683450dc630",
+      "b22104be-932a-4069-bb27-f6c820096a20",
+      "84e4e230-6607-4568-86bf-a8c82ce9bf97"
+    ],
+    "cast": [
+      {
+        "castUuid": "ab80f4af-e90e-4be2-b868-7836a0962886",
+        "characterName": "Lin Qiang",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "fa30feef-3408-4ccc-831c-8bc9101dd6e5",
+        "characterName": "Chen Xing Yuan",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "3aa5d790-ff04-4f65-8945-fcea12667f20",
+        "characterName": "Xing Li",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "03fc533d-98f0-4dea-8e15-3d48f5a0ab05",
+        "characterName": "Qian Cai",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "1edf9e8e-db82-4530-84e9-d75999436821",
+        "characterName": "Zheng Shuai",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "d340f5fe-4e65-45fe-9cd9-8d26255394a1",
+        "characterName": "Yuan Guan Kui",
+        "role": "Support Role"
+      }
+    ],
+    "photos": [],
+    "coverPhoto": "4eNb2Q_4f_km0pl6.jpg",
+    "genres": [
+      "123e4567-e89b-12d3-a456-426614174002"
+    ]
+  },
+  {
+    "uuid": "5f25b8d5-bcc1-43d8-9ff1-a6a6681afd9c",
+    "title": "A Love So Romantic",
+    "mmTitle": "ကဗျာဆန်တဲ့အချစ်",
+    "story": "ရိုးရှင်းတဲ့ ပန်းသည်မလေး Su Xiaowan (ဆူးရှောင်ဝမ်) ဟာ ချမ်းသာတဲ့ Gu (ကူ) မိသားစုနဲ့ \"မောင်နှမ စာချုပ်\" ကို မတော်တဆ လက်မှတ်ရေးထိုးမိလိုက်တဲ့အခါ သူမရဲ့ ဘဝလေး ဇောက်ထိုးမိုးမျှော် ဖြစ်သွားပါတော့တယ်။\nညီမငယ်တစ်ယောက်နေရာကနေ ဟန်ဆောင်နေထိုင်ရင်း၊ အပြောအဆိုကြမ်းတမ်းတဲ့ သခင်ကြီး Gu Yanxi (ကူယန်ရှီး) ရဲ့ အဆုံးမရှိတဲ့ နောက်ပြောင်မှုတွေကို ရင်ဆိုင်ကျော်ဖြတ်ဖို့ သူမရဲ့ ပါးနပ်မှုတွေကို အသုံးချရပါတော့တယ်။\nသူမဟာ ဒုတိယသခင်လေး Gu Ziqian (ကူဇီချန်) ရဲ့ နွေးထွေးတဲ့ စောင့်ရှောက်မှုအောက်မှာ ခိုလှုံရာကို ရှာတွေ့ခဲ့ပေမယ့်၊ အဲ့ဒီနွေးထွေးမှုရဲ့ နောက်ကွယ်က လျှို့ဝှက်ချက်တွေကိုတော့ သူမ မသိခဲ့ပါဘူး။\nရယ်မောစရာကောင်းတဲ့ မိသားစုရေးရာ ကိစ္စတွေနဲ့ ရှုပ်ထွေးတဲ့ တြိဂံအချစ်ဇာတ်လမ်းကြားမှာ၊ Xiaowan တစ်ယောက် သူမကို ဒေါသထွက်အောင် အမြဲလုပ်နေတဲ့ အစ်ကိုဖြစ်သူကိုပဲ မထင်မှတ်ဘဲ ချစ်မိသွားတဲ့အခါ...\nထူးခြားဆန်းပြားတဲ့ ဒီစင်ဒရဲလားလေးရဲ့ နှလုံးသားကို ဘယ်သခင်လေးက သိမ်းပိုက်သွားမလဲဆိုတာကို ဒီနေ့ပဲ A Love So Romantic ဇာတ်လမ်းတွဲမှာ စောင့်မျှော်ကြည့်ရှုလိုက်ပါ!",
+    "country_uuid": "2e9a6f69-4ab1-443b-b260-adadfe2acd87",
+    "rating": "7.7",
+    "type": "Drama",
+    "format": "Standard Series",
+    "watchLink": "https://youtube.com/playlist?list=PLDvC3rTFTO1BcvQywfYNM5HuPUzjnKkfr&si=D2h5Kxz5DwzqZkOX",
+    "episodes": 32,
+    "episodeLinks": [
+      {
+        "title": "Watch Link",
+        "description": "",
+        "link": "https://youtube.com/playlist?list=PLDvC3rTFTO1BcvQywfYNM5HuPUzjnKkfr&si=D2h5Kxz5DwzqZkOX"
+      }
+    ],
+    "aired": "Dec 24, 2020 - Jan 7, 2021",
+    "duration": "35 min",
+    "orginalNetworks": [
+      "7d588361-e0f3-499f-94da-9c744655dfdd"
+    ],
+    "cast": [
+      {
+        "castUuid": "88834e2d-4674-4dfd-a6ea-d6b5e39180cc",
+        "characterName": "Su Xiao Wan",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "53e01c03-dbac-45d4-a768-9f22f1332764",
+        "characterName": "Gu Yan Xi",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "62f42bcf-267b-48f2-bde2-3673e651bc27",
+        "characterName": "Gu Zi Qian",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "e34efc6e-7e79-4db0-bee6-7d99bcfed6f6",
+        "characterName": "Madame Ru",
+        "role": "Support Role"
+      },
+      {
+        "castUuid": "7cf71712-9011-44cc-b311-b4ddfe3f20e0",
+        "characterName": "Ru Ying",
+        "role": "Support Role"
+      },
+      {
+        "castUuid": "b8a8b9f1-cf8d-48b3-9f8a-1de02c85a9b9",
+        "characterName": "Xiao Ya",
+        "role": "Support Role"
+      }
+    ],
+    "photos": [],
+    "coverPhoto": "rXvXp_4f_wryqmh.jpg",
+    "genres": [
+      "3ddaa4a7-aba2-4f53-9b92-121a8a26059d",
+      "29a5b7e7-25b7-4241-bfc9-9a69e10b010a",
+      "123e4567-e89b-12d3-a456-426614174000"
+    ]
+  },
+  {
+    "uuid": "a6541fba-d5b3-4cb6-9546-70e72cd2f111",
+    "title": "Sword of Legends Season 2",
+    "mmTitle": "အမှောင်ခွင်းမယ့် ဓားဧကရာဇ် အတွဲ(၂)",
+    "story": "ရှေးဟောင်းဒဏ္ဍာရီလာ နတ်ဆိုးဓားကြီး နိုးထလာကာ လောကကြီးကို ခြိမ်းခြောက်လာသောအခါ...\nထိုအမှောင်စွမ်းအင်၏ ကျိန်စာသင့်နေသော လူငယ်ဓားသမားလေး ပိုင်လီတူစု သည် သူ၏ကံကြမ္မာဆိုးကို တွန်းလှန်ရမည်။\nအချစ်၊ သစ္စာတရားနှင့် သူငယ်ချင်းမေတ္တာတို့ ပေါင်းစပ်ပြီး ကြီးကျယ်ခမ်းနားသော ခရီးစဉ်ကြီးတစ်ခုကို စတင်လိုက်ကြသည်။\nကြမ်းတမ်းသော တိုက်ပွဲများကြားမှ သူ၏ အတွင်းစိတ်အမှောင်ထုကို အနိုင်ယူပြီး လောကကြီးကို ကယ်တင်နိုင်ပါ့မလား။\nအကောင်းဆုံး တရုတ်သိုင်းကား စိတ်ကူးယဉ်ဇာတ်လမ်းတွဲ (ဒဏ္ဍာရီလာ ဓားများ) ကို ယခုပင် ခံစားကြည့်ရှုလိုက်ပါ!",
+    "country_uuid": "2e9a6f69-4ab1-443b-b260-adadfe2acd87",
+    "rating": "7.8",
+    "type": "Drama",
+    "format": "Standard Series",
+    "watchLink": "https://youtube.com/playlist?list=PLDvC3rTFTO1BeFYKbatxZnhLYCnDeY75p&si=hZf5BmXIpHsCB7LX",
+    "episodes": 0,
+    "episodeLinks": [
+      {
+        "title": "Watch Link",
+        "description": "",
+        "link": "https://youtube.com/playlist?list=PLDvC3rTFTO1BeFYKbatxZnhLYCnDeY75p&si=hZf5BmXIpHsCB7LX"
+      }
+    ],
+    "aired": "Jul 12, 2018 - Aug 16, 2018",
+    "duration": "45 min",
+    "orginalNetworks": [
+      "84e4e230-6607-4568-86bf-a8c82ce9bf97"
+    ],
+    "cast": [
+      {
+        "castUuid": "b959e7ba-8f04-41f4-8a1d-6c4a73fb7e1c",
+        "characterName": "Yue Wu Yei",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "05f306e7-be03-4fe0-835e-6309ac9449a7",
+        "characterName": "Wen Ren Yu",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "3660861f-a053-43e0-906a-55391f044851",
+        "characterName": "Xia Yi Ze",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "7e37cce8-8296-4f80-8260-f0afefd1f530",
+        "characterName": "Tong",
+        "role": "Support Role"
+      },
+      {
+        "castUuid": "5dcd9625-3396-4468-a701-a75c215e15eb",
+        "characterName": "Fu Qing Yi",
+        "role": "Support Role"
+      },
+      {
+        "castUuid": "eb011249-ee62-4d3d-af81-28e7a296fbab",
+        "characterName": "Xi Miao Hua",
+        "role": "Support Role"
+      }
+    ],
+    "photos": [],
+    "coverPhoto": "bK5RZf_i1iufb.jpg",
+    "genres": [
+      "580cb991-1214-438f-afda-f62a46a6722d",
+      "67e291e7-016c-4ac5-8249-20fc1a5eebd2"
+    ]
+  },
+  {
+    "uuid": "337a283d-b583-4c2a-8974-d558b448d9f4",
+    "title": "Goodbye My Love 2099",
+    "mmTitle": "ချစ်သူ့နုတ်ဆက် ၂၀၉၉",
+    "story": "Goodbye My Love (2099) သည် သမိုင်းနောက်ခံ ရှေးဟောင်းနန်းတွင်းပုံစံနှင့် သိပ္ပံစိတ်ကူးယဉ် (Sci-Fi) အချစ်ဟာသတို့ကို ပေါင်းစပ်ရိုက်ကူးထားသော ဇာတ်လမ်းတွဲတစ်ပုဒ် ဖြစ်ပါသည်။ ဇာတ်လမ်းမှာ စိတ်ကူးယဉ် (Virtual) ကမ္ဘာတစ်ခု၏ ဘုရင်ဖြစ်သော်လည်း တိုင်းပြည်အုပ်ချုပ်ရန် စိတ်အားထက်သန်မှုမရှိဘဲ ပျင်းရိပျင်းတွဲ နေတတ်သူ ဧကရာဇ် ချန်ရှောင်ဟွား (Chen Xiao Hua) နှင့် နန်းတွင်းအမတ်များက မိဖုရားရွေးချယ်ရန် စီစဉ်ရာမှ စတင်ပါသည်။ ထိုအချိန်တွင် ၂၀၉၉ ခုနှစ်မှ AI စက်ရုပ်မိဖုရား လေဒီရှောင် (Lady Xiao 2099) ရောက်ရှိလာခဲ့ပြီး ခေတ်မီနည်းပညာနှင့် ထူးခြားဆန်းပြားသော နည်းလမ်းများကို အသုံးပြုကာ ဘုရင်ကြီး ချန်ရှောင်ဟွားကို စည်းကမ်းတကျဖြစ်လာအောင် လေ့ကျင့်ပျိုးထောင်ပေးရန် ကြိုးပမ်းပါတော့သည်။   ဇာတ်လမ်းတစ်လျှောက်တွင် စိတ်ခံစားချက်မရှိသော AI မိဖုရားလေးနှင့် လွတ်လပ်ပေါ့ပါးစွာ နေတတ်သော ဧကရာဇ်တို့ကြား တစ်ဦးနှင့်တစ်ဦး နားလည်မှုလွဲခြင်းများ၊ နန်းတွင်းအရှုပ်တော်ပုံများနှင့် ပြည်ပရန်သူများ၏ ကျူးကျော်မှုများကို အတူတကွ ရင်ဆိုင်ဖြေရှင်းရင်း ဟာသနှောသော အဖြစ်အပျက်များ ပေါ်ပေါက်လာပါသည်။ အချိန်ကြာလာသည်နှင့်အမျှ စက်ရုပ်မိဖုရားလေးသည် လူသားတို့၏ ခံစားချက်များကို နားလည်စပြုလာပြီး ဧကရာဇ် ချန်ရှောင်ဟွားအပေါ် စစ်မှန်သော မေတ္တာသက်ဝင်လာခဲ့သော်လည်း မတူညီသော ခေတ်ကာလနှင့် ဖြစ်တည်မှုတို့ကြားမှ အခက်အခဲများကို မည်သို့ကျော်ဖြတ်ကြမည်ဆိုသည်ကို စိတ်ဝင်စားဖွယ် ရိုက်ကူးတင်ဆက်ထားပါသည်။",
+    "country_uuid": "2e9a6f69-4ab1-443b-b260-adadfe2acd87",
+    "rating": "7",
+    "type": "Drama",
+    "format": "Standard Series",
+    "watchLink": "https://youtube.com/playlist?list=PLDvC3rTFTO1CgwyuwYziT7v4dk-9LCDba&si=4T5rSFG4WxOqbUPN",
+    "episodes": 18,
+    "episodeLinks": [
+      {
+        "title": "Watch Link",
+        "description": "",
+        "link": "https://youtube.com/playlist?list=PLDvC3rTFTO1CgwyuwYziT7v4dk-9LCDba&si=4T5rSFG4WxOqbUPN"
+      }
+    ],
+    "aired": "May 16, 2025 - May 26, 2025",
+    "duration": "35 min",
+    "orginalNetworks": [
+      "7d588361-e0f3-499f-94da-9c744655dfdd"
+    ],
+    "cast": [
+      {
+        "castUuid": "4bd70a31-6060-4fe6-b7ca-3e497c856c35",
+        "characterName": "\"2099\"/ Jiang Tao",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "e98d925d-283f-4ba1-86cb-0e766dcd208a",
+        "characterName": "Chen Xiao Hua",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "96146d55-fa29-4ad9-a8b2-d08ff547b905",
+        "characterName": "Zhang Jin Long / Da Si Ma",
+        "role": "Support Role"
+      },
+      {
+        "castUuid": "402adf9f-3bcc-4a3d-ad82-900a6f1b2d1f",
+        "characterName": "Xin Cai Yi",
+        "role": "Support Role"
+      },
+      {
+        "castUuid": "c127c09f-3015-4044-bba2-0cf59ca9ed7a",
+        "characterName": "Prince Wu",
+        "role": "Support Role"
+      },
+      {
+        "castUuid": "39551fbf-7380-4d30-8b92-7105ab6db6a7",
+        "characterName": "Long Qi",
+        "role": "Support Role"
+      }
+    ],
+    "photos": [],
+    "coverPhoto": "zBm83z_4f_mxeub6.jpg",
+    "genres": [
+      "3ddaa4a7-aba2-4f53-9b92-121a8a26059d",
+      "29a5b7e7-25b7-4241-bfc9-9a69e10b010a",
+      "123e4567-e89b-12d3-a456-426614174000",
+      "c666257d-2155-41ba-a1fa-ce4498e92e9a"
+    ]
+  },
+  {
+    "uuid": "1f9cd5b3-582f-49ac-b7c1-d8a10487145c",
+    "title": "Taoism Grandmaster",
+    "mmTitle": "တာအိုဆရာသခင်နဲ့ မိစ္ဆာဝံပုလွေ",
+    "story": "လွန်ခဲ့သော နှစ်ပေါင်း ၃၀၀၀ က စစ်နတ်ဘုရား ယန်ကျန့် (Yang Jian) သည် လောကကြီးအား ဖျက်ဆီးမည့် ဘေးအန္တရာယ်ကြီး ကျရောက်လာလိမ့်မည်ဟု နိမိတ်ဖတ်ခဲ့သည်။ ထိုကပ်ဘေးမှ ကယ်တင်နိုင်ရန်အတွက် \"နတ်ဘုရားချပ်ဝတ်တန်ဆာ\" ကို စုဆောင်းပြီး အသုံးပြုနိုင်မည့် ရွေးချယ်ခံရသူ \"တာအိုဆရာသခင်\" ပေါ်ထွက်လာလိမ့်မည်ဟု ဆိုခဲ့သည်။\n\nအရှေ့ဟန်မင်းဆက် (East Han Dynasty) ကာလသို့ ရောက်သောအခါ ဝံပုလွေမိစ္ဆာများ သည် လူသားတို့၏ နယ်မြေများကို ကျူးကျော်တိုက်ခိုက်လာကြသည်။ ထို့ကြောင့် တာအိုမဟာမိတ်အဖွဲ့ သည် ကပ်ဘေးမှ ကယ်တင်မည့်သူကို ရှာဖွေရန် လူငယ်စွမ်းရည်ရှင်များကို စုဆောင်းကာ အသက်ဘေးနီးလှသော စမ်းသပ်ပွဲကြီးတစ်ခုကို ပြုလုပ်ခဲ့သည်။ ထိုစမ်းသပ်ပွဲအတွင်း လျှို့ဝှက်ဆန်းပြားပြီး ထက်မြက်လှသော လူငယ်လေး ကျန်းလင် (Zhang Ling) နှင့် သူ၏သူငယ်ချင်း ထျဲလန် (Tie Lang) တို့သည် အခက်အခဲများကို ကျော်ဖြတ်ရင်း၊ ချစ်ခြင်း၊ မုန်းခြင်း၊ သစ္စာဖောက်ခြင်းများနှင့် လောကကြီးကို ကယ်တင်ရန် ကြိုးပမ်းကြပုံကို ရင်သပ်ရှုမောဖွယ် ရိုက်ကူးထားခြင်း ဖြစ်သည်။",
+    "country_uuid": "2e9a6f69-4ab1-443b-b260-adadfe2acd87",
+    "rating": "7.8",
+    "type": "Drama",
+    "format": "Standard Series",
+    "watchLink": "https://youtube.com/playlist?list=PLDvC3rTFTO1Cj2sBTDW29dWtA1DPvxXdz&si=Zd3ovjyrrzAWdHqm",
+    "episodes": 46,
+    "episodeLinks": [
+      {
+        "title": "Watch Link",
+        "description": "",
+        "link": "https://youtube.com/playlist?list=PLDvC3rTFTO1Cj2sBTDW29dWtA1DPvxXdz&si=Zd3ovjyrrzAWdHqm"
+      }
+    ],
+    "aired": "May 21, 2018 - Jul 16, 2018",
+    "duration": "46 min",
+    "orginalNetworks": [
+      "b22104be-932a-4069-bb27-f6c820096a20"
+    ],
+    "cast": [
+      {
+        "castUuid": "ee767620-be60-43bf-896a-673eb75a0193",
+        "characterName": "Zhang Ling",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "6d06273b-f41a-4723-afeb-9d24912168a7",
+        "characterName": "Donghuang Feifei",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "7472ca8b-cdf8-4fbe-b95a-7accff025fc2",
+        "characterName": "Tie Lang",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "9c902ac0-6061-4d41-a21e-95e3ebb9eb32",
+        "characterName": "Kun Lun",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "f39962af-e931-47dd-a606-6e4cbe32befc",
+        "characterName": "Xiao Wu Sheng",
+        "role": "Support Role"
+      },
+      {
+        "castUuid": "c93b8019-b803-4552-a8ad-257eff28cd91",
+        "characterName": "Lian Chang Feng",
+        "role": "Support Role"
+      }
+    ],
+    "photos": [],
+    "coverPhoto": "Orpnbf_u8eml5.jpg",
+    "genres": [
+      "580cb991-1214-438f-afda-f62a46a6722d",
+      "67e291e7-016c-4ac5-8249-20fc1a5eebd2"
+    ]
+  },
+  {
+    "uuid": "61fafc90-0835-4692-afa0-3c7b8c255d67",
+    "title": "The Deer and the Cauldron (2014)",
+    "mmTitle": "မြင့်မိုရ်တောင် နယ်စားမင်း",
+    "story": "သိုင်းလောကသား ညီအကိုများအကြိုက် ရယ်လည်းရယ်ရတဲ့ ကားလေးတခုကို တင်ပေးလိုက်ပါတယ်ဗျ။ သိုင်းပညာမတတ်ပေမဲ့ ပါးစပ်အပြောကောင်းပြီး ဉာဏ်နီဉာဏ်နက်များတဲ့ \"ဝေရှောက်ပေါင်\" ဆိုတဲ့လူငယ်လေး နန်းတွင်းထဲအထိ အခွင့်အရေးရပြီး ပတ်မွှေပုံတွေကို စိတ်လှုပ်ရှားဖွယ် တွေ့မြင်ရမှာပါ။ နန်းတွင်းအရှုပ်တော်ပုံတွေ၊ ဟာသအလွဲအချော်တွေနဲ့ အလှည့်အပြောင်းပေါင်းများစွာ ပါဝင်တာမို့ တစ်ပိုင်းပြီးတစ်ပိုင်း ရပ်လို့မရအောင် ဆွဲဆောင်မှုရှိတဲ့ ဇာတ်ကားကောင်းတစ်ခု ဖြစ်ပါတယ်။ သဲထိတ်ရင်ဖို နန်းတွင်းသိုင်းကား ဇာတ်ကားကောင်းလေးတခု ဒီနေ့ပဲ တင်ဆက်ပေးလိုက်ပါရစေခင်ဗျာ၊ မင်းသားတွေကတော့ ပရိတ်သတ်နဲ့ ရင်းနှီးပြီးသားတွေမို့ အထွေအထူး မိတ်ဆက်မနေတော့ပဲ အခုပဲကြည့်လိုက်ပါတော့ဗျာ။",
+    "country_uuid": "2e9a6f69-4ab1-443b-b260-adadfe2acd87",
+    "rating": "7.6",
+    "type": "Drama",
+    "format": "Standard Series",
+    "watchLink": "https://youtube.com/playlist?list=PLFPR130EDHNc&si=un7tLDY-Vzz16Iei",
+    "episodes": 50,
+    "episodeLinks": [
+      {
+        "title": "Watch Link",
+        "description": "",
+        "link": "https://youtube.com/playlist?list=PLFPR130EDHNc&si=un7tLDY-Vzz16Iei"
+      }
+    ],
+    "aired": "Dec 20, 2014 - Jan 9, 2015",
+    "duration": "45 min",
+    "orginalNetworks": [
+      "46eba4a8-896a-43c5-9c1a-5c83860f4537"
+    ],
+    "cast": [
+      {
+        "castUuid": "572187b6-13e1-4bd4-9d72-e2841187cd2c",
+        "characterName": "Wei Xiao Bao",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "ef45308a-895d-4e40-b97c-70baecaf8565",
+        "characterName": "Shuang Er",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "79b6aa66-60fa-4fb7-aacf-b28684e6f4c5",
+        "characterName": "Emperor Kang Xi",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "607010ed-a6bf-466c-b60a-cf56dc7e4165",
+        "characterName": "Princess Jian Ning",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "73518fb0-cfb4-4147-89cc-fe2b27dc2370",
+        "characterName": "Su Quan",
+        "role": "Support Role"
+      },
+      {
+        "castUuid": "40a38373-a527-4dd8-ab27-e0c793bb5214",
+        "characterName": "A Ke / Chen Yuan Yuan",
+        "role": "Support Role"
+      }
+    ],
+    "photos": [],
+    "coverPhoto": "NRlWvf_lyvhiz.jpg",
+    "genres": [
+      "580cb991-1214-438f-afda-f62a46a6722d"
+    ]
+  },
+  {
+    "uuid": "468879aa-ab34-44ef-91ef-2cea9d25903d",
+    "title": "My Amazing Boyfriend",
+    "mmTitle": "ကျွန်မချစ်သူ လူထူးဆန်း",
+    "story": "ဇာတ်လမ်းအကျဉ်း:\n\nကံဆိုးမကင်းဖြစ်တတ်တဲ့ ဒုတိယတန်းစား မင်းသမီးလေး Tian Jingzhi နဲ့ အနှစ် ၅၀၀ တိုင်တိုင် အိပ်မောကျနေခဲ့တဲ့ မသေမျိုး အစွမ်းထက်အမျိုးသား Xue Lingqiao တို့ရဲ့ ထူးဆန်းတဲ့ ဆုံစည်းမှုကို ရိုက်ကူးထားတာဖြစ်ပါတယ်။ ယာဉ်မတော်တဆမှုတစ်ခု ကြောင့် Tian Jingzhi ရဲ့ သွေးဟာ အိပ်မောကျနေတဲ့ Xue Lingqiao ကို နိုးထသွားစေခဲ့ပြီး သူတို့နှစ်ယောက်ဟာ မကင်းရာမကင်းကြောင်း အတူတူနေထိုင်ကြရပါတော့တယ်။ Xue Lingqiao ဟာ သူ့ကို လွန်ခဲ့တဲ့ နှစ် ၅၀၀ က ဘယ်သူကြံစည်ခဲ့သလဲဆိုတာ စုံစမ်းရင်း Tian Jingzhi ရဲ့ ကံဆိုးမှုတွေကို အံ့ဩဖွယ်အစွမ်းတွေနဲ့ ကာကွယ်ပေးရာကနေ နှစ်ယောက်ကြားထဲမှာ ရယ်မောစရာ၊ ရင်ခုန်စရာ သံယောဇဉ်စတွယ်လာပုံကို ရိုက်ကူးထားတဲ့ ရိုမန်းတစ်ဟာသ ဒရမ်မာဖြစ်ပါတယ်။",
+    "country_uuid": "2e9a6f69-4ab1-443b-b260-adadfe2acd87",
+    "rating": "7.8",
+    "type": "Drama",
+    "format": "Standard Series",
+    "watchLink": "https://youtube.com/playlist?list=PLQTrE85lVxJg&si=Vl0BrfNuGUiTl0wZ",
+    "episodes": 28,
+    "episodeLinks": [
+      {
+        "title": "Watch Link",
+        "description": "",
+        "link": "https://youtube.com/playlist?list=PLQTrE85lVxJg&si=Vl0BrfNuGUiTl0wZ"
+      }
+    ],
+    "aired": "Apr 25, 2016 - May 13, 2016",
+    "duration": "45 min",
+    "orginalNetworks": [
+      "a5964301-937e-4d38-8b25-e5107541c4c0"
+    ],
+    "cast": [
+      {
+        "castUuid": "2c0865a2-74dc-44dc-a13f-7c6dee3de734",
+        "characterName": "Tian Jing Zhi",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "c1ffccb6-4682-4279-b32a-29443a4fdfda",
+        "characterName": "Xue Ling Qiao",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "0e3ebb32-4a0e-4265-9e2e-cacdb80ec305",
+        "characterName": "Zhang Xuan Xuan",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "1a35dfa5-2e05-4725-8bdb-7aacf29c9e4a",
+        "characterName": "Li Yan Zhi [Policial]",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "776c5f6c-465b-4cce-a813-c69c2a6394b8",
+        "characterName": "Feng Dong Dong [Jing Zhi's assistant]",
+        "role": "Support Role"
+      },
+      {
+        "castUuid": "9b8f2e61-5826-45e5-a7c4-e52c278f4df4",
+        "characterName": "Hong Shi Guang / Lai Bao",
+        "role": "Support Role"
+      }
+    ],
+    "photos": [],
+    "coverPhoto": "vy7XXf_axqvmg.jpg",
+    "genres": [
+      "29a5b7e7-25b7-4241-bfc9-9a69e10b010a",
+      "123e4567-e89b-12d3-a456-426614174000",
+      "c666257d-2155-41ba-a1fa-ce4498e92e9a",
+      "6699cefb-d260-481a-9ecc-8c2776fbe5a9"
+    ]
+  },
+  {
+    "uuid": "2f3b9499-a7d6-4d58-953b-d2a105fd1635",
+    "title": "General and I",
+    "mmTitle": "စစ်သူကြီးနှင့် ကျွန်မ",
+    "story": "ရန်သူ့တိုင်းပြည်နှစ်ခုရဲ့ အတော်ဆုံး စစ်သူကြီးနဲ့ ပါရမီရှင် စစ်ဗျူဟာမှူးမလေးတို့ စစ်မြေပြင်မှာ ထိပ်တိုက်တွေ့ဆုံရင်း တစ်ယောက်ရဲ့ ဉာဏ်ပညာနဲ့သတ္တိကို တစ်ယောက်က အသိအမှတ်ပြုကာ အသက်ပေးချစ်မိသွားကြပေမဲ့ တိုင်းပြည်အာဏာလုပွဲတွေနဲ့ သစ္စာတရားတွေကြား ကြီးမားတဲ့ အချစ်စမ်းသပ်မှုတွေနဲ့ ရင်ဆိုင်ရတဲ့ ဇာတ်လမ်းဖြစ်ပါတယ်။ သွေးစွန်းနေတဲ့ စစ်မီးလျှံတွေကို အဆုံးသတ်ဖို့ နှစ်ဦးသား ပူးပေါင်းဗျူဟာခင်းပြီး တိုက်ပွဲဝင်ပုံတွေက အပိုင်းတိုင်းကို အသက်ရှူမှားလောက်အောင် ရင်ခုန်စိတ်လှုပ်ရှားစေမှာပါ။",
+    "country_uuid": "2e9a6f69-4ab1-443b-b260-adadfe2acd87",
+    "rating": "7.8",
+    "type": "Drama",
+    "format": "Standard Series",
+    "watchLink": "https://youtube.com/playlist?list=PLFZ1O36Ie9gM&si=M7siplwHU5_NPx8F",
+    "episodes": 62,
+    "episodeLinks": [
+      {
+        "title": "Watch Link",
+        "description": "",
+        "link": "https://youtube.com/playlist?list=PLFZ1O36Ie9gM&si=M7siplwHU5_NPx8F"
+      }
+    ],
+    "aired": "Jan 2, 2017 - Jul 10, 2017",
+    "duration": "45 min",
+    "orginalNetworks": [
+      "a5964301-937e-4d38-8b25-e5107541c4c0",
+      "7652f868-4567-47ea-8677-2783edd992a0"
+    ],
+    "cast": [
+      {
+        "castUuid": "fd0c46bd-915c-4b20-84d3-81e69aa6ab25",
+        "characterName": "Chu Bei Jie",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "5191ab06-36e6-44d2-b61c-ea7490a337a4",
+        "characterName": "Bai Ping Ting",
+        "role": "Main Role"
+      },
+      {
+        "castUuid": "a37be930-f111-4faa-a92a-44e8233ee0b3",
+        "characterName": "He Xia",
+        "role": "Support Role"
+      },
+      {
+        "castUuid": "3f87160d-a46d-458b-889b-abd5d19133f0",
+        "characterName": "Princess Yao Tian",
+        "role": "Support Role"
+      },
+      {
+        "castUuid": "0a12701b-27ad-4f6f-b3de-47224d011dd0",
+        "characterName": "Zhang Wen Zheng Support Ro",
+        "role": "Support Role"
+      },
+      {
+        "castUuid": "bfe1a395-7475-406a-ace2-5a0801fe23de",
+        "characterName": "Zhang Yun Er [Noble Consort Zhang]",
+        "role": "Support Role"
+      }
+    ],
+    "photos": [],
+    "coverPhoto": "R3K6Ef_vjuqdp.jpg",
+    "genres": [
+      "123e4567-e89b-12d3-a456-426614174000",
+      "580cb991-1214-438f-afda-f62a46a6722d",
+      "67e291e7-016c-4ac5-8249-20fc1a5eebd2",
+      "402f80a3-609b-4893-b27a-7f19fbd49cf6"
+    ]
   }
 ]

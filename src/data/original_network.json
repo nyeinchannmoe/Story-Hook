@@ -58,5 +58,13 @@
     {
         "uuid": "46eba4a8-896a-43c5-9c1a-5c83860f4537",
         "name": "BTV"
+    },
+    {
+        "uuid": "7652f868-4567-47ea-8677-2783edd992a0",
+        "name": "LeTV"
+    },
+    {
+        "uuid": "12885788-ab58-4df9-b38c-68f26d278b3b",
+        "name": "Sohu TV"
     }
 ]

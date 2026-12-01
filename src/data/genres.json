@@ -70,5 +70,9 @@
     {
         "uuid": "07f0f3cb-0e1f-4690-9570-f7447802e12a",
         "name": "Thriller"
+    },
+    {
+        "uuid": "c666257d-2155-41ba-a1fa-ce4498e92e9a",
+        "name": "Sci-Fi"
     }
 ]
