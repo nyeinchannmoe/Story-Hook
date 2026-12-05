@@ -74,5 +74,41 @@
     {
         "uuid": "c666257d-2155-41ba-a1fa-ce4498e92e9a",
         "name": "Sci-Fi"
+    },
+    {
+        "uuid": "5554b7b0-1f63-4fe8-a3b3-a5c5b623e1b7",
+        "name": "Political"
+    },
+    {
+        "uuid": "e7489e67-15fe-437d-90d5-a9da1f1da750",
+        "name": "Psychological"
+    },
+    {
+        "uuid": "bce909b7-14d1-4254-8564-6a305cd2fea2",
+        "name": "Sports"
+    },
+    {
+        "uuid": "45edd388-6197-40ed-a630-af04d40cc3f9",
+        "name": "Food"
+    },
+    {
+        "uuid": "8bba0cbf-479f-40d1-8c94-3d878ee74d69",
+        "name": "Adventure"
+    },
+    {
+        "uuid": "c2a37b4c-f21d-48b6-9c8c-f213b5308eb4",
+        "name": "Medical"
+    },
+    {
+        "uuid": "8ad4e02a-a4d7-4a9d-9491-0859b271eb4c",
+        "name": "Music"
+    },
+    {
+        "uuid": "2af466bf-2d99-4a5c-8996-ad36d8b5c161",
+        "name": "Martial Arts"
+    },
+    {
+        "uuid": "b75f226a-ac77-4f4f-b865-874cb241dc89",
+        "name": "Law"
     }
 ]

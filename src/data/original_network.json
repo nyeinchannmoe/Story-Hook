@@ -66,5 +66,29 @@
     {
         "uuid": "12885788-ab58-4df9-b38c-68f26d278b3b",
         "name": "Sohu TV"
+    },
+    {
+        "uuid": "a07cdbfd-4e43-4d2a-8e95-6b3f0928166f",
+        "name": "jTBC"
+    },
+    {
+        "uuid": "45a7631c-5406-4359-92b5-3c54595ad3ad",
+        "name": "COUPANG TV"
+    },
+    {
+        "uuid": "1ac19881-2dbb-4f6c-8abc-877aadd72fb8",
+        "name": "TVING"
+    },
+    {
+        "uuid": "83caee42-06c3-4455-b2ec-2b1bac38111a",
+        "name": "Apple TV+"
+    },
+    {
+        "uuid": "6fec5fdb-c0ab-47cb-86d7-aa39f283ab33",
+        "name": "Disney+"
+    },
+    {
+        "uuid": "e5f47b54-d32a-4c4a-9fe7-5b0a15ccf940",
+        "name": "Daum Kakao TV"
     }
 ]
